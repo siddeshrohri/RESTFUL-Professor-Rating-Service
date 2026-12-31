@@ -1,0 +1,74 @@
+[
+{
+  "model": "professor_rating.professor",
+  "pk": "P1",
+  "fields": {
+    "name": "Andrew Ng",
+    "department": "Computer Science"
+  }
+},
+{
+  "model": "professor_rating.professor",
+  "pk": "P2",
+  "fields": {
+    "name": "Geoffrey Hinton",
+    "department": "Computer Science"
+  }
+},
+{
+  "model": "professor_rating.professor",
+  "pk": "P3",
+  "fields": {
+    "name": "Terence Tao",
+    "department": "Mathematics"
+  }
+},
+{
+  "model": "professor_rating.module",
+  "pk": 1,
+  "fields": {
+    "module_code": "CS101",
+    "name": "Introduction to AI",
+    "department": "Computer Science",
+    "year": 2023,
+    "semester": "1",
+    "average_rating": 3.0,
+    "professors": [
+      "P1",
+      "P2",
+      "P3"
+    ]
+  }
+},
+{
+  "model": "professor_rating.module",
+  "pk": 2,
+  "fields": {
+    "module_code": "CS102",
+    "name": "Deep Learning",
+    "department": "Computer Science",
+    "year": 2023,
+    "semester": "2",
+    "average_rating": 3.0,
+    "professors": [
+      "P1",
+      "P2"
+    ]
+  }
+},
+{
+  "model": "professor_rating.module",
+  "pk": 3,
+  "fields": {
+    "module_code": "MATH202",
+    "name": "Linear Algebra",
+    "department": "Mathematics",
+    "year": 2023,
+    "semester": "1",
+    "average_rating": 3.0,
+    "professors": [
+      "P3"
+    ]
+  }
+}
+]

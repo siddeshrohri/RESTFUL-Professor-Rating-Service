@@ -92,11 +92,18 @@ The client application adheres to the provided specifications. The available com
 ### Local Setup
 1. Install dependencies:  
    `pip install -r requirements.txt`
-3. Apply migrations:  
+2. Go to the Django project:  
+   `cd professor_rating_service`
+3. Create the database:  
    `python manage.py migrate`
-4. Run the server:  
+4. Optional: load three example professors and modules:  
+   `python manage.py loaddata demo`
+5. Create your own admin account:  
+   `python manage.py createsuperuser`
+6. Run the server:  
    `python manage.py runserver`
-5. Access the application at:  
-   `http://127.0.0.1:8000/`
+7. Open `http://127.0.0.1:8000/`
+
+On a server, set the `DJANGO_SECRET_KEY` environment variable to a long random value.
 
 For deployment, the application is hosted on PythonAnywhere (e.g., `sc22sro.pythonanywhere.com`).
